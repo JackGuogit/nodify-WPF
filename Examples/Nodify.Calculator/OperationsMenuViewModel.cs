@@ -1,6 +1,9 @@
-﻿using System;
+﻿using Elsa.Workflows;
+using Elsa.Workflows.Activities;
+using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.Versioning;
 using System.Windows;
 
 namespace Nodify.Calculator
@@ -91,5 +94,19 @@ namespace Nodify.Calculator
             }
             Close();
         }
+        /// <summary>
+        /// elsa
+        /// </summary>
+        /// <param name="obj"></param>
+        private void CreateOperation(object? obj)
+        {
+
+
+            if (obj is OperationInfoViewModel operationInfo)
+            {
+                CreateOperation(operationInfo);
+            }
+        }
+
     }
 }
